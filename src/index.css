@@ -1,0 +1,23 @@
+
+@import "tailwindcss";
+
+@theme {
+  --font-roboto: "Roboto", sans-serif;
+  --brand: #1F4B43;
+}
+
+body {
+  font-family: var(--font-roboto);
+}
+
+.text-brand {
+  color: var(--brand);
+}
+
+.bg-brand {
+  background-color: var(--brand);
+}
+
+.border-brand {
+  border-color: var(--brand);
+}
